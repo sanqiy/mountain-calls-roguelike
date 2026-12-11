@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII Roguelike</title>
+<style>
+  html, body { margin: 0; min-height: 100%; background: #0d0f14; }
+  body { display: flex; align-items: flex-start; justify-content: center; padding: 12px; box-sizing: border-box; }
+  #screen {
+    margin: 0; white-space: pre; color: #c9d1d9;
+    font: 15px/1.3 "DejaVu Sans Mono", "Courier New", monospace;
+    background: #0d0f14;
+  }
+  #screen .head { color: #e6c87a; font-weight: bold; }
+  #screen .panel { color: #9ecbff; }
+  #screen .log { color: #d2a8ff; }
+  #screen .foot { color: #8b949e; }
+  #screen .title { color: #e6c87a; }
+  #screen .won { color: #7ee787; font-weight: bold; }
+  #screen .dead { color: #ff7b72; font-weight: bold; }
+  #screen .pl { color: #ffd700; font-weight: bold; }
+  #screen .wall { color: #6e7681; }
+  #screen .floor { color: #484f58; }
+  #screen .peak { color: #d0d7de; }
+  #screen .pine { color: #3fb950; }
+  #screen .water { color: #58a6ff; }
+  #screen .ice { color: #79c0ff; }
+  #screen .chasm { color: #f0883e; }
+  #screen .home { color: #7ee787; font-weight: bold; }
+  #screen .clue { color: #79c0ff; font-weight: bold; }
+  #screen .curse { color: #d2a8ff; font-weight: bold; }
+  #screen .relic { color: #ffd700; font-weight: bold; }
+  #screen .item { color: #ffa657; font-weight: bold; }
+  #screen .goat { color: #d2a8ff; }
+  #screen .wolf { color: #d0d7de; font-weight: bold; }
+  #screen .bandit { color: #f0883e; font-weight: bold; }
+  #screen .beast { color: #ff7b72; font-weight: bold; }
+</style>
+</head>
+<body>
+<pre id="screen" aria-label="When the Mountain Calls: an ASCII roguelike. Move with the arrow keys or WASD."></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
